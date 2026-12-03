@@ -1,4 +1,4 @@
-# AI-Driven Attack Detection, Path Prediction & Risk Intelligence System
+# Network Attack Detection, Path Prediction & Risk Intelligence System
 pip install -r requirements.txt
 python -m src.domain_scanner yourdomain.com     # Stage 1 only
 python main.py yourdomain.com                   # full pipeline -> output/report.md, output/attack_path.png
